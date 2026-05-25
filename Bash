@@ -1,0 +1,12 @@
+app/.gitkeep
+components/.gitkeep
+dashboard/.gitkeep
+lib/.gitkeep
+hooks/.gitkeep
+services/.gitkeep
+public/.gitkeep
+styles/.gitkeep
+types/.gitkeep
+supabase/.gitkeep
+api/.gitkeep 
+.
